@@ -1,104 +1,852 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sivakumaran Laxshana</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sivakumaran Laxshana, junior full stack developer from Jaffna. Explore my skills and web projects.">
+    <meta name="theme-color" content="#17182D">
+    <title>Sivakumaran Laxshana | Junior Full Stack Developer</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-
-    <section id="home">
-        <img src="lax.jpej.png" alt="photo" class="profile-hero">
-        <h1>Sivakumaran Laxshana</h1>
-        <p class="subtitle">Web Designer & Developer</p>
-    </section>
-
-    <section id="about">
-        <h1>About Me</h1>
-        <div class="about-card">
-            <div class="info-group">
-                <p><b>Name:</b> Sivakumaran Laxshana</p>
-                <p><b>Age:</b> 21</p>
-                <p><b>Address:</b> Thankodai, Karainagar, Jaffna</p>
-            </div>
-            <hr>
-            <p class="bio-text">
-                I am a hardworking and self-motivated individual who enjoys learning
-                new skills and taking on challenges. I can work well both individually
-                and in a team. I believe in continuous learning and personal growth.
-            </p>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="site-width header-layout">
+            <a class="brand" href="#home">Laxshana</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" role="list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </section>
+    </header>
 
-    <section id="skills">
-        <h1>Personal Skills</h1>
-        <p class="skills-intro">Continuous learning and personal growth define my approach to development.</p>
-        
-        <div class="skills-container">
-            <div class="skill-card">
-                <div class="circle html-circle">84%</div>
-                <h3>HTML</h3>
+    <main id="main-content" tabindex="-1">
+        <section class="hero-band" id="home" aria-labelledby="hero-title" tabindex="-1">
+            <div class="site-width hero">
+                <div class="hero-intro">
+                    <h1 id="hero-title">Sivakumaran <span>Laxshana</span></h1>
+                    <p class="hero-role">Junior Full Stack Developer</p>
+                    <p class="hero-description">I build responsive web applications and work with frontend
+                        interfaces, backend APIs, and databases.</p>
+                    <div class="actions">
+                        <a class="portfolio-button button-primary" href="#projects">View Projects</a>
+                        <a class="portfolio-button button-outline" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+                <div class="portrait-frame">
+                    <img class="portrait" src="./assets/profile.webp" width="1254" height="1254"
+                        alt="Portrait of Sivakumaran Laxshana" fetchpriority="high">
+                </div>
             </div>
+        </section>
 
-            <div class="skill-card">
-                <div class="circle css-circle">70%</div>
-                <h3>CSS</h3>
+        <section class="section-band" id="about" aria-labelledby="about-title" tabindex="-1">
+            <div class="site-width about-layout">
+                <h2 class="section-title" id="about-title">About Me</h2>
+                <div class="about-copy">
+                    <p>I’m Sivakumaran Laxshana, a junior full stack developer from Jaffna,
+                        Sri Lanka. I completed a six-month Full Stack Web Development program
+                        at UKI Technology School. I’ve worked with React, FastAPI, and MySQL
+                        to build web applications, including Millet Plus, a platform for millet
+                        farmers and buyers.</p>
+                    <p>I enjoy building interfaces, testing REST APIs, and integrating services
+                        for AI, image storage, and SMS.</p>
+                </div>
             </div>
+        </section>
 
-            <div class="skill-card">
-                <div class="circle bs-circle">73%</div>
-                <h3>Bootstrap</h3>
-            </div>
-        </div>
-    </section>
-    <section id="projects">
-        <div class="projects-title">
-        <h1>Projects</h1> 
-        </div>
-            <div class="project-container">
-            <div class="project-card">
-                <div class="project-content">
-                 <h2>Airbnb Clone</h2>
-                 <p>Modern Airbnb Landing Page using html ,css and Bootstrap.</p>
-            </div>
-            </div>
-            <div class="project-container">
-            <div class="project-card">
-                <div class="project-content">
-               <h2>Design Sphere company</h2>
-               <p>Desing sphere website html ,css.</p>
-            </div>
-            </div>
-        </div>
-    </section>
+        <section class="section-band" id="education" aria-labelledby="education-title" tabindex="-1">
+            <div class="site-width">
+                <h2 class="section-title" id="education-title">Education &amp; Certifications</h2>
+                <div class="education-grid">
+                    <article class="site-card education-card">
+                        <span class="education-icon" aria-hidden="true"></span>
+                        <div>
+                            <h3>Full Stack Web Development</h3>
+                            <p class="education-meta">UKI Technology School, Jaffna</p>
+                            <p>Completed a six-month program in 2026</p>
+                        </div>
+                    </article>
+                    <article class="site-card education-card">
+                        <span class="education-icon" aria-hidden="true"></span>
+                        <div>
+                            <h3>G.C.E. Advanced Level</h3>
+                            <p class="education-meta">Stream: Biological Science</p>
+                            <p>Biology (C), Chemistry (C), Physics (S)</p>
+                        </div>
+                    </article>
+                </div>
 
-
-
-    <section id="contact">
-        <h1>Contact</h1>
-        <div class="contact-grid">
-            <div class="contact-card">
-                <h3>Phone</h3>
-                <a href="tel:+94773151373">+94 773151373</a>
+                <div class="certifications">
+                    <h3 class="subsection-title">Certifications &amp; Achievements</h3>
+                    <ul class="site-card certificate-list" role="list">
+                        <li>
+                            <div>
+                                <p class="certificate-name">Intro to AI Ethics</p>
+                                <p class="certificate-issuer">Kaggle</p>
+                            </div>
+                            <a class="certificate-link" href="https://www.kaggle.com/learn/certification/sivakumaranlaxshana/intro-to-ai-ethics"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="View Certificate for Intro to AI Ethics (opens in a new tab)">View Certificate</a>
+                        </li>
+                        <li>
+                            <div>
+                                <p class="certificate-name">GitHub Basics</p>
+                                <p class="certificate-issuer">Simplilearn SkillUp</p>
+                            </div>
+                            <a class="certificate-link" href="https://certificates.simplicdn.net/share/11111235_11456049_1796202211916.pdf"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="View Certificate for GitHub Basics (opens in a new tab)">View Certificate</a>
+                        </li>
+                        <li>
+                            <div>
+                                <p class="certificate-name">Full-Stack Development 101</p>
+                                <p class="certificate-issuer">Simplilearn SkillUp</p>
+                            </div>
+                            <a class="certificate-link" href="https://certificates.simplicdn.net/share/11111394_11456049_1796203638565.pdf"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="View Certificate for Full-Stack Development 101 (opens in a new tab)">View Certificate</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
+        </section>
 
-            <div class="contact-card">
-                <h3>WhatsApp</h3>
-                <a href="https://wa.me/94773151373" target="_blank">+94 773151373</a>
+        <section class="section-band" id="skills" aria-labelledby="skills-title" tabindex="-1">
+            <div class="site-width">
+                <h2 class="section-title" id="skills-title">Technical Skills</h2>
+                <div class="skill-grid">
+                    <article class="site-card skill-card">
+                        <h3>Programming Languages</h3>
+                        <ul class="tag-list" role="list">
+                            <li><span class="skill-icon icon-python" aria-hidden="true"></span><span>Python</span></li>
+                            <li><span class="skill-icon icon-javascript" aria-hidden="true"></span><span>JavaScript</span></li>
+                        </ul>
+                    </article>
+                    <article class="site-card skill-card">
+                        <h3>Frontend Development</h3>
+                        <ul class="tag-list" role="list">
+                            <li><span class="skill-icon icon-html" aria-hidden="true"></span><span>HTML5</span></li>
+                            <li><span class="skill-icon icon-css" aria-hidden="true"></span><span>CSS3</span></li>
+                            <li><span class="skill-icon icon-bootstrap" aria-hidden="true"></span><span>Bootstrap</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">⚛</span><span>React</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">↯</span><span>Vite</span></li>
+                        </ul>
+                    </article>
+                    <article class="site-card skill-card">
+                        <h3>Backend Development</h3>
+                        <ul class="tag-list" role="list">
+                            <li><span class="skill-symbol" aria-hidden="true">ϟ</span><span>FastAPI</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">⇄</span><span>REST APIs</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">◫</span><span>SQLAlchemy</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">✓</span><span>Pydantic</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">⇅</span><span>Alembic</span></li>
+                            <li><span class="skill-symbol" aria-hidden="true">◇</span><span>JWT Authentication</span></li>
+                        </ul>
+                    </article>
+                </div>
+
+                <dl class="site-card fact-list">
+                    <div>
+                        <dt>Database</dt>
+                        <dd>MySQL</dd>
+                    </div>
+                    <div>
+                        <dt>API Testing &amp; Integration</dt>
+                        <dd>
+                            <p>Postman, JWT Bearer Token Testing, API Key Integration</p>
+                            <p>I use Postman to test API requests and responses, including protected
+                                endpoints that require a JWT bearer token. I’ve also worked with API keys
+                                to integrate external services.</p>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Development Tools</dt>
+                        <dd>Git, GitHub</dd>
+                    </div>
+                    <div>
+                        <dt>AI Development Tools</dt>
+                        <dd>ChatGPT, Codex</dd>
+                    </div>
+                    <div>
+                        <dt>AI Integrations</dt>
+                        <dd>Groq API, Gemini API</dd>
+                    </div>
+                    <div>
+                        <dt>Deployment</dt>
+                        <dd>Vercel, Railway, GitHub Pages</dd>
+                    </div>
+                    <div>
+                        <dt>External Services</dt>
+                        <dd>Cloudinary for image storage, Notify.lk for SMS</dd>
+                    </div>
+                </dl>
             </div>
+        </section>
 
-            <div class="contact-card">
-                <h3>Email</h3>
-                <a href="mailto:sivakumaranluxshana39@gmail.com">sivakumaranluxshana39@gmail.com</a>
+        <section class="section-band" id="soft-skills" aria-labelledby="soft-skills-title">
+            <div class="site-width">
+                <h2 class="section-title" id="soft-skills-title">Soft Skills</h2>
+                <ul class="soft-grid" role="list">
+                    <li class="site-card">Leadership</li>
+                    <li class="site-card">Empathy</li>
+                    <li class="site-card">Teamwork</li>
+                    <li class="site-card">Communication</li>
+                    <li class="site-card">Problem Solving</li>
+                    <li class="site-card">Creativity</li>
+                    <li class="site-card">Time Management</li>
+                    <li class="site-card">Adaptability</li>
+                </ul>
             </div>
+        </section>
 
-            <div class="contact-card">
-                <h3>Address</h3>
-                <p>Thankodai, Karainagar, Jaffna</p>
+        <section class="section-band projects-section" id="projects" aria-labelledby="projects-title" tabindex="-1">
+            <div class="site-width">
+                <h2 class="section-title centered-title" id="projects-title">Projects</h2>
+                <div class="carousel" id="project-carousel">
+                    <div class="carousel-stage" id="project-slides">
+                        <article class="site-card project-card" aria-labelledby="project-millet-plus-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/millet-plus.webp" width="1080" height="516"
+                                        alt="Millet Plus home page with farmer and buyer options" loading="lazy" decoding="async">
+                                    <span class="featured-badge">Featured Project</span>
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-millet-plus-title" tabindex="-1">Millet Plus</h3>
+                                    <p>Connects millet farmers and buyers through harvest listings, orders, and crop-care guidance.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>FastAPI</li>
+                                        <li>MySQL</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://millet-plus.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Millet Plus (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Millet Plus" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Browse harvest listings, place orders, and access AI crop-care guidance, advice history, and reminders.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>My contribution</dt>
+                                        <dd>Developed the crop-health backend workflow, including AI guidance, advice history, and reminder endpoints.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, JavaScript, FastAPI, Python, MySQL, SQLAlchemy, Alembic, JWT, Groq AI, Cloudinary, Notify.lk, Vercel, Railway</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-food-ordering-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/food-ordering.webp" width="1080" height="516"
+                                        alt="Food Ordering System home page" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-food-ordering-title" tabindex="-1">Food Ordering System</h3>
+                                    <p>A web application for browsing food and placing online orders.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>FastAPI</li>
+                                        <li>SQLAlchemy</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://food-ordering-system-lovat.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Food Ordering System (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Food Ordering System" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Browse the menu and place orders through the web app.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, JavaScript, Vite, Bootstrap, Axios, Python, FastAPI, SQLAlchemy, Pydantic, PyMySQL, JWT</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-pipe-quest-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/pipe-quest.webp" width="1080" height="516"
+                                        alt="PipeQuest showing the First Bloom puzzle" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-pipe-quest-title" tabindex="-1">PipeQuest</h3>
+                                    <p>A browser puzzle where players connect pipe pieces to form a continuous path.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>Vite</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://pipe-quest.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for PipeQuest (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show PipeQuest" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Eight levels, water flow that detects leaks, keyboard controls, and saved progress.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, Vite, JavaScript, CSS</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-pocket-budget-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/pocket-budget.png" width="720" height="344"
+                                        alt="Illustration of a budget dashboard with a spending chart" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-pocket-budget-title" tabindex="-1">PocketBudget</h3>
+                                    <p>A personal budgeting app for tracking expenses and organizing spending.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>Vite</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://pocket-budget-chi.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for PocketBudget (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show PocketBudget" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Track expenses in Sri Lankan rupees, keep records in the browser, and export them as CSV.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, Vite, JavaScript, CSS, localStorage</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-minesweeper-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/minesweeper.webp" width="1080" height="516"
+                                        alt="Minesweeper game board" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-minesweeper-title" tabindex="-1">Minesweeper</h3>
+                                    <p>A puzzle where players uncover safe tiles and flag suspected mines.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>Vite</li>
+                                        <li>localStorage</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://minesweeper-ten-virid.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Minesweeper (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Minesweeper" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Choose from three difficulty levels. The first move is safe, and the game tracks your best times.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, Vite, JavaScript, CSS, localStorage</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-queueflow-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/queueflow.webp" width="1080" height="516"
+                                        alt="Aureum Bank queue management home page" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-queueflow-title" tabindex="-1">Bank Queue Management (QueueFlow)</h3>
+                                    <p>A queue management system where bank customers get tickets and staff call the next ticket and update its status.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>Python</li>
+                                        <li>FastAPI</li>
+                                        <li>MySQL</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://bank-queue-frontend.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Bank Queue Management (QueueFlow) (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Bank Queue Management (QueueFlow)" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Customers get queue tickets. Staff call the next ticket at a counter and update its status.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>My contribution</dt>
+                                        <dd>Backend development for ticket and counter workflows.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Backend stack</dt>
+                                        <dd>Python, FastAPI, SQLAlchemy, MySQL, JWT</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-plant-health-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/plant-health.webp" width="1080" height="516"
+                                        alt="Plant Health Analysis System home page" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-plant-health-title" tabindex="-1">Plant Health Analysis System</h3>
+                                    <p>Records plant health checks and uses Gemini to suggest possible problems and care steps.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>FastAPI</li>
+                                        <li>Gemini API</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://plant-health-system-2hvu.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Plant Health Analysis System (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Plant Health Analysis System" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Record a plant health check and get Gemini suggestions for possible problems and next steps.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>React, Vite, Python, FastAPI, MySQL, Gemini API</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-color-nest-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/color-nest.png" width="720" height="344"
+                                        alt="Illustration of a color palette" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-color-nest-title" tabindex="-1">Color Nest</h3>
+                                    <p>Explore color combinations for web designs.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://sivakumaranlaxshana.github.io/Color_Nest/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Color Nest (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Color Nest" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Explore palettes, save favorites, and copy individual HEX color codes.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>HTML, CSS, vanilla JavaScript</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-class-time-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/class-time.png" width="720" height="344"
+                                        alt="Illustration of a weekly class timetable" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-class-time-title" tabindex="-1">Class Time</h3>
+                                    <p>Check class schedules using an online timetable.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://sivakumaranlaxshana.github.io/Class_Time/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Class Time (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Class Time" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Add classes and review them in a weekly timetable.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>HTML, CSS, vanilla JavaScript</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-sudoku-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/sudoku.png" width="720" height="344"
+                                        alt="Illustration of a Sudoku grid" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-sudoku-title" tabindex="-1">Sudoku</h3>
+                                    <p>Solve a browser-based number puzzle by filling the grid using logic.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://sivakumaranlaxshana.github.io/sodoku/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Sudoku (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Sudoku" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Enter numbers into a Sudoku grid, solve the puzzle, or reset it to start over.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>HTML, CSS, vanilla JavaScript</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-event-ease-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/event-ease.png" width="720" height="344"
+                                        alt="Illustration of an event directory" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-event-ease-title" tabindex="-1">Event Ease</h3>
+                                    <p>Find event information in a clear, easy-to-read layout.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://sivakumaranlaxshana.github.io/Event_Ease/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Event Ease (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Event Ease" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Browse a responsive directory of sample workshops, live music, and sports events in Colombo.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>HTML, CSS, vanilla JavaScript</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-grade-mate-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/grade-mate.webp" width="1080" height="516"
+                                        alt="Grade Mate subject and marks entry screen" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-grade-mate-title" tabindex="-1">Grade Mate</h3>
+                                    <p>A web tool for working with student grades.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>HTML</li>
+                                        <li>CSS</li>
+                                        <li>JavaScript</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://sivakumaranlaxshana.github.io/Grade_Mate/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Grade Mate (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Grade Mate" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Enter subject marks, review your results, and check them against the grade scale.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Stack</dt>
+                                        <dd>HTML, CSS, vanilla JavaScript</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+
+                        <article class="site-card project-card" aria-labelledby="project-library-management-title">
+                            <div class="project-content">
+                                <div class="project-media">
+                                    <img class="project-thumbnail" src="./assets/library-management.webp" width="1080" height="516"
+                                        alt="BookNest digital library home page" loading="lazy" decoding="async">
+                                </div>
+                                <div class="project-copy">
+                                    <h3 id="project-library-management-title" tabindex="-1">Library Management System</h3>
+                                    <p>A web application for organizing library records.</p>
+                                    <ul class="tag-list" role="list" aria-label="Technologies">
+                                        <li>React</li>
+                                        <li>Vite</li>
+                                        <li>React Router</li>
+                                    </ul>
+                                    <div class="actions">
+                                        <a class="portfolio-button button-primary" href="https://library-management-eight-gamma.vercel.app/"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="Live Demo for Library Management System (opens in a new tab)">Live Demo</a>
+                                        <button class="portfolio-button button-outline project-details-toggle" type="button"
+                                            aria-expanded="false" aria-controls="project-details" hidden>View Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-preview" type="button" aria-label="Show Library Management System" hidden></button>
+                            <template>
+                                <dl class="fact-list">
+                                    <div>
+                                        <dt>Features</dt>
+                                        <dd>Browse the book collection and organize library records through the admin panel.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Frontend stack</dt>
+                                        <dd>React, JavaScript, Vite, React Router</dd>
+                                    </div>
+                                </dl>
+                            </template>
+                        </article>
+                    </div>
+                    <div class="carousel-controls" hidden>
+                        <button class="portfolio-button button-outline" type="button" data-step="-1" aria-controls="project-slides">Previous</button>
+                        <span class="project-counter" aria-hidden="true">1 / 13</span>
+                        <button class="portfolio-button button-outline" type="button" data-step="1" aria-controls="project-slides">Next</button>
+                    </div>
+                    <p class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+                    <section class="site-card project-details" id="project-details" aria-labelledby="project-details-title" hidden>
+                        <h3 id="project-details-title"></h3>
+                        <div class="project-details-body"></div>
+                    </section>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <section class="section-band" id="contact" aria-labelledby="contact-title" tabindex="-1">
+            <div class="site-width site-card contact-card">
+                <div>
+                    <h2 class="section-title" id="contact-title">Let’s Connect</h2>
+                    <p class="contact-description">I’m open to junior developer and internship opportunities. If you’d like
+                        to discuss a role or a project, feel free to contact me.</p>
+                </div>
+                <dl class="contact-details">
+                    <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:sivakumaranlaxshana@gmail.com">sivakumaranlaxshana@<wbr>gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+94773151373">+94 77 315 1373</a></dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Jaffna, Sri Lanka</dd>
+                    </div>
+                    <div>
+                        <dt>GitHub</dt>
+                        <dd><a href="https://github.com/sivakumaranlaxshana">github.com/<wbr>sivakumaranlaxshana</a></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        (() => {
+            const carousel = document.querySelector("#project-carousel");
+            const controls = carousel.querySelector(".carousel-controls");
+            const counter = carousel.querySelector(".project-counter");
+            const status = carousel.querySelector('[role="status"]');
+            const details = carousel.querySelector("#project-details");
+            const detailsTitle = details.querySelector("h3");
+            const detailsBody = details.querySelector(".project-details-body");
+            const projects = Array.from(carousel.querySelectorAll(".project-card"), (card) => ({
+                card,
+                title: card.querySelector("h3"),
+                content: card.querySelector(".project-content"),
+                toggle: card.querySelector(".project-details-toggle"),
+                preview: card.querySelector(".project-preview"),
+                facts: card.querySelector("template")
+            }));
+            let activeIndex = 0;
+
+            function wrappedIndex(index) {
+                return (index + projects.length) % projects.length;
+            }
+
+            function setDetails(open) {
+                const project = projects[activeIndex];
+                project.toggle.setAttribute("aria-expanded", String(open));
+                project.toggle.textContent = open ? "Hide Details" : "View Details";
+                details.hidden = !open;
+
+                if (open) {
+                    detailsTitle.textContent = project.title.textContent + " Details";
+                    detailsBody.replaceChildren(project.facts.content.cloneNode(true));
+                    detailsTitle.scrollIntoView({ block: "nearest" });
+                }
+            }
+
+            function showProject(index, announce = false, focusTitle = false) {
+                setDetails(false);
+                activeIndex = wrappedIndex(index);
+                const previousIndex = wrappedIndex(activeIndex - 1);
+                const nextIndex = wrappedIndex(activeIndex + 1);
+
+                projects.forEach((project, position) => {
+                    const isActive = position === activeIndex;
+                    const isPrevious = position === previousIndex;
+                    const isNext = position === nextIndex;
+                    const isPreview = isPrevious || isNext;
+
+                    project.card.hidden = !isActive && !isPreview;
+                    project.content.inert = !isActive;
+                    project.toggle.hidden = !isActive;
+                    project.preview.hidden = !isPreview;
+                    if (isActive) project.card.dataset.position = "current";
+                    else if (isPreview) project.card.dataset.position = isPrevious ? "previous" : "next";
+                    else delete project.card.dataset.position;
+                });
+
+                const activeTitle = projects[activeIndex].title;
+                counter.textContent = (activeIndex + 1) + " / " + projects.length;
+                if (focusTitle) activeTitle.focus({ preventScroll: true });
+                if (announce) {
+                    status.textContent = activeTitle.textContent + ", project " + (activeIndex + 1) + " of " + projects.length + ".";
+                }
+            }
+
+            controls.querySelectorAll("button").forEach((button) => {
+                button.addEventListener("click", () => showProject(activeIndex + Number(button.dataset.step), true));
+            });
+
+            projects.forEach((project, index) => {
+                project.preview.addEventListener("click", () => showProject(index, true, true));
+                project.toggle.addEventListener("click", () => setDetails(details.hidden));
+            });
+
+            carousel.addEventListener("keydown", (event) => {
+                if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+                if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+
+                event.preventDefault();
+                const step = event.key === "ArrowLeft" ? -1 : 1;
+                const focusTitle = !controls.contains(document.activeElement);
+                showProject(activeIndex + step, true, focusTitle);
+            });
+
+            showProject(0);
+            controls.hidden = false;
+            carousel.classList.add("is-ready");
+            carousel.setAttribute("role", "region");
+            carousel.setAttribute("aria-roledescription", "carousel");
+            carousel.setAttribute("aria-label", "Projects");
+        })();
+    </script>
 </body>
 </html>
