@@ -601,6 +601,21 @@ a:hover {
     object-fit: cover;
 }
 
+.project-text-thumbnail {
+    display: grid;
+    place-items: center;
+    container-type: inline-size;
+    padding: 1rem;
+    background: radial-gradient(ellipse at top, color-mix(in srgb, var(--accent) 13%, var(--panel)), var(--page) 78%);
+    color: var(--heading);
+    text-align: center;
+}
+
+.project-text-thumbnail span {
+    font: 400 clamp(1.35rem, 8cqi, 3rem)/1.12 var(--serif);
+    text-wrap: balance;
+}
+
 .featured-badge {
     position: absolute;
     inset: 0.75rem auto auto 0.75rem;
